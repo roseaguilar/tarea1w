@@ -1,0 +1,63 @@
+*{
+    margin: 10px; padding: 0px; border: 0px;
+}
+.caja1{
+    background-color: rgb(227, 24, 34);
+    padding: 20px;
+    margin: 10px;
+    border: 7px;
+    border-style: solid;
+    border-color: #1e0303;
+}
+.caja2{
+    background-color: rgba(239, 203, 44, 0.967);
+    padding: 40px;
+    border: 7px;
+    border-style: solid;
+    border-color: #1e0303;
+}
+.caja3{
+    background-color: rgb(105, 176, 12);
+    border: 1px;
+    border-style: solid;
+    padding: 20px;
+    text-align: center;
+    border: 7px;
+    border-style: solid;
+    border-color: #1e0303;
+}
+.caja2-1{
+    background-color: rgb(131, 9, 9);
+    padding: 25px;
+    border: 7px;
+    border-style: solid;
+    border-color: #1e0303;
+}
+.caja2-2{
+    background-color: rgb(170, 4, 13);
+    padding:30px;
+    border: 7px;
+    border-style: solid;
+    border-color: #1e0303;
+}
+.caja2-3{
+    background-color: rgb(143, 18, 18);
+    padding: 15px;
+    border: 7px;
+    border-style: solid;
+    border-color: #1e0303;
+}
+.caja2-4{
+    background-color: deeppink;
+    padding: 15px;
+    border: 7px;
+    border-style: solid;
+    border-color: #1e0303;
+}
+.caja2-5{
+    background-color: blueviolet;
+    padding: 20px;
+    border: 7px;
+    border-style: solid;
+    border-color: #1e0303;
+}
